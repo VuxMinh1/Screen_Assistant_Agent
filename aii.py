@@ -7,7 +7,6 @@ from PIL import ImageGrab, Image
 from pytesseract import Output
 from datetime import datetime
 
-
 pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 
 OUTPUT_FOLDER = "data_monitor"
